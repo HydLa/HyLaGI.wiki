@@ -1,7 +1,8 @@
 # First Example
 
 The following program (also called a model) describes a sawtooth function with the following shape:
-![image](https://github.com/user-attachments/assets/68bccc93-cade-4efc-bd53-40370370a418)
+
+<img src="https://github.com/user-attachments/assets/68bccc93-cade-4efc-bd53-40370370a418" width="30%"/>
 
     INIT     <=> 0 <= f < 2.
     INCREASE <=> [](f' = 1).
