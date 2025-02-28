@@ -17,4 +17,4 @@ To run HydLa programs on your computer, a simulation engine of HydLa, named [HyL
 
 For example, the following trajectories were computed from a bouncing ball model whose initial height is given as a symbolic parameter ranging between 0 and 10.
 
-![image](https://github.com/user-attachments/assets/63ede8ca-a376-4170-9da3-e0a9f2ea32c3)
+<img src="https://github.com/user-attachments/assets/63ede8ca-a376-4170-9da3-e0a9f2ea32c3" width="35%"/>
