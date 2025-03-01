@@ -2,46 +2,52 @@
 
 # Syntax
 - The abstract syntax of HydLa is given in the following BNF.
-//#ref(./HydLa_BNF.png, center);
-#ref(./HydLa-syntax.png,center,80%);
+
+![HydLa-syntax](https://github.com/user-attachments/assets/bba6d919-2c51-44b4-8ff4-03f1457c04a6)
 
 - The concrete syntax uses the symbols in the following table.
-#ref(./HydLa-symbols.png,center,50%);
 
-- A HydLa program consists of '''definitions of constraints''' and '''declarations of constraint hierarchies''', each of which is described below.
+![HydLa-symbols](https://github.com/user-attachments/assets/7c72aae2-6c02-4878-b24b-1bab0b1f4000)
+
+- A HydLa program consists of *definitions of constraints* and *declarations of constraint hierarchies*, each of which is described below.
 
 ## Definition
-- A definition allows us to define a named constraint with arguments using the operator "$\texttt{<=>}$".  It allows us to define a named constraint hierarchies   as well.
+A definition allows us to define a named constraint with arguments using the operator `<=>`.
+It allows us to define a named constraint hierarchies as well.
 If the definition has no arguments, we can omit parentheses.
 
-   INIT <=> y = 0 & y' = 0.  // definition of a constraint for the initial state of a ball.
-   FALL <=> [](y'' = -10).   // definition of a constraint for falling of the ball.
-   BOUNCE(x) <=> [](x- = 0 => x' = -x'-).  // definition of a constraint for bouncing of the ball.
-   BALL{FALL << BOUNCE}. // definition of a constraint hierarchy for the ball.
+     INIT <=> y = 0 & y' = 0.  // definition of a constraint for the initial state of a ball.
 
-- '''Constraints''' allow conjunctions of constraints and implications.
-- The antecedents of implications are called '''guards'''.
-- "$\texttt{[]}$" (called '''box''' or '''always''') is a temporal operator which means that the constraint always holds from the time point at which the constraint is enabled.
-- A variable name ($\textit{vname}$) starts with a lowercase letter.
-- The notation $\textit{vname}′$ means the derivative of $\textit{vname}$, and $\textit{vname}\verb|−|$ means the left-hand limit of $\textit{vname}$.
+     FALL <=> [](y'' = -10).   // definition of a constraint for falling of the ball.
+     BOUNCE(x) <=> [](x- = 0 => x' = -x'-).  // definition of a constraint for bouncing of the ball.
+     BALL{FALL << BOUNCE}. // definition of a constraint hierarchy for the ball.
+
+- *Constraints* allow conjunctions of constraints and implications.
+- The antecedents of implications are called *guards*.
+- `[]` (called *box* or *always*) is a temporal operator which means that the constraint always holds from the time point at which the constraint is enabled.
+- A variable name $vname$ starts with a lowercase letter.
+- The notation $vname′$ means the derivative of $vname$, and $vname$`-` means the left-hand limit of $vname$.
 
 ## Declaration of Constraint Hierarchies
 - A constraint can be given higher or lower priority than another.
-- The declaration $A \mathrel{\texttt{<<}} B$ states that the constraint A is weaker (i.e., of lower priority) than B.  The relation $A \mathrel{\texttt{<<}} B$ is a strict partial order which is irreflexive, transitive and asymmetric.
-- If we compose constraints with "$\texttt{,}$" instead of "$\texttt{<<}$", there is ordering between them.
-- The operator "$\texttt{<<}$" has a higher precedence than "$,$", that is, $A, B \mathrel{\texttt{<<}} C$  is equivalent to $A, (B \mathrel{\texttt{<<}} C)$.
-- The unit of constraints declared with a priority is called a '''module''' or a '''constraint module'''. 
+- The declaration $A$`<<`$B$ states that the constraint $A$ is weaker (i.e., of lower priority) than $B$.
+The relation $A$`<<`$B$ is a strict partial order which is irreflexive, transitive and asymmetric.
+- If we compose constraints with "`,`" instead of "`<<`", there is ordering between them.
+- The operator "`<<`" has a higher precedence than "`,`", that is, $A, B$`<<`$C$  is equivalent to
+$A, (B$`<<`$C)$.
+- The unit of constraints declared with a priority is called a *module* or a *constraint module*. 
 - The meaning of a HydLa program is a set of trajectories that satisfy maximal consistent sets of candidate constraint modules sets at each time point. 
 - Each candidate constraint set must satisfy the conditions below:
 
-\[\forall M_1, M_2((M_1 \ll M_2 \land M_1 \in {MS} \,) \Rightarrow M_2 \in {MS}\,)\]
-\[\forall R  (\neg \exists M( R \ll M )  \Rightarrow R \in {MS} \,)\]
+$$\forall M_1, M_2((M_1 \ll M_2 \land M_1 \in {MS} \,) \Rightarrow M_2 \in {MS}\,)$$
+
+$$\forall R  (\neg \exists M( R \ll M )  \Rightarrow R \in {MS} \,)$$
 
 ## List Comprehension
 - In the modeling of hybrid systems, we often come across necessity to introduce
 multiple similar objects.
 - HydLa provides list comprehention to describe models with multiple objects.
-- A list can be defined by the operator "$\texttt{:=}$", like $\texttt{X := {x0..x9}.}$
+- A list can be defined by the operator "`:=`", like `X := {x0..x9}`
 - There are two types of lists: priority lists and expression lists.
 
 ### Priority List
