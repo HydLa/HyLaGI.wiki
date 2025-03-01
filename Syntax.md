@@ -1,15 +1,17 @@
 (under construction)
 
 # Syntax
-- The abstract syntax of HydLa is given in the following BNF.
+The abstract syntax of HydLa is given in the following BNF.
 
-![HydLa-syntax](https://github.com/user-attachments/assets/bba6d919-2c51-44b4-8ff4-03f1457c04a6)
+<img src="https://github.com/user-attachments/assets/bba6d919-2c51-44b4-8ff4-03f1457c04a6" width="55%"/> 
 
-- The concrete syntax uses the symbols in the following table.
+  
+The concrete syntax uses the symbols in the following table.
 
-![HydLa-symbols](https://github.com/user-attachments/assets/7c72aae2-6c02-4878-b24b-1bab0b1f4000)
+<img src="https://github.com/user-attachments/assets/7c72aae2-6c02-4878-b24b-1bab0b1f4000" width="65%"/> 
 
-- A HydLa program consists of *definitions of constraints* and *declarations of constraint hierarchies*, each of which is described below.
+  
+A HydLa program consists of *definitions of constraints* and *declarations of constraint hierarchies*, each of which is described below.
 
 ## Definition
 A definition allows us to define a named constraint with arguments using the operator `<=>`.
@@ -17,7 +19,6 @@ It allows us to define a named constraint hierarchies as well.
 If the definition has no arguments, we can omit parentheses.
 
      INIT <=> y = 0 & y' = 0.  // definition of a constraint for the initial state of a ball.
-
      FALL <=> [](y'' = -10).   // definition of a constraint for falling of the ball.
      BOUNCE(x) <=> [](x- = 0 => x' = -x'-).  // definition of a constraint for bouncing of the ball.
      BALL{FALL << BOUNCE}. // definition of a constraint hierarchy for the ball.
@@ -25,8 +26,8 @@ If the definition has no arguments, we can omit parentheses.
 - *Constraints* allow conjunctions of constraints and implications.
 - The antecedents of implications are called *guards*.
 - `[]` (called *box* or *always*) is a temporal operator which means that the constraint always holds from the time point at which the constraint is enabled.
-- A variable name $vname$ starts with a lowercase letter.
-- The notation $vname′$ means the derivative of $vname$, and $vname$`-` means the left-hand limit of $vname$.
+- A variable name *vname* starts with a lowercase letter.
+- The notation *vname*$′$ means the derivative of *vname*, and *vname*$-$ means the left-hand limit of *vname*.
 
 ## Declaration of Constraint Hierarchies
 - A constraint can be given higher or lower priority than another.
