@@ -1,5 +1,3 @@
-(under construction)
-
 - [[pdf]](https://doi.org/10.1007/978-3-030-41131-2_8) [[slides]](https://www.ueda.info.waseda.ac.jp/~ueda/pub/cyphy2019slides.pdf)
 Yunosuke Yamada, Masashi Sato and Kazunori Ueda: Constraint-based modeling and symbolic simulation of hybrid systems with HydLa and HyLaGI. In Proc. 9th International Workshop on Model-Based Design of Cyber-Physical Systems (CyPhy 2019), LNCS 11971, Springer-Verlag, 2020, pp.153-178, DOI: https://doi.org/10.1007/978-3-030-41131-2_8.
 
