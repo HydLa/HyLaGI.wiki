@@ -26,9 +26,9 @@ If the definition has no arguments, we can omit parentheses.
 - *Constraints* allow conjunctions of constraints and implications.
 - The antecedents of implications are called *guards*.
 - `[]` (called *box* or *always*) is a temporal operator which means that the constraint always holds from the time point at which the constraint is enabled.
-- A variable name $v\kern-1pt n\kern-1pt a\kern-1pt m\kern-1pt e$ starts with a lowercase letter.
-- The notation $v\kern-1pt n\kern-1pt a\kern-1pt m\kern-1pt e′$ means the derivative of $v\kern-1pt n\kern-1pt a\kern-1pt m\kern-1pt e$,
-and $v\kern-1pt n\kern-1pt a\kern-1pt m\kern-1pt e\kern-1pt -$ means the left-hand limit of $v\kern-1pt n\kern-1pt a\kern-1pt m\kern-1pt e$.
+- A variable name $\textit{vname}$ starts with a lowercase letter.
+- The notation $\textit{vname}′$ means the derivative of $\textit{vname}$,
+and $\textit{vname}-$ means the left-hand limit of $\textit{vname}$.
 
 ## Declaration of Constraint Hierarchies
 - A constraint can be given higher or lower priority than another.
