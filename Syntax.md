@@ -1,3 +1,5 @@
+
+
 # Syntax
 The abstract syntax of HydLa is given in the following BNF.
 
@@ -24,8 +26,9 @@ If the definition has no arguments, we can omit parentheses.
 - *Constraints* allow conjunctions of constraints and implications.
 - The antecedents of implications are called *guards*.
 - `[]` (called *box* or *always*) is a temporal operator which means that the constraint always holds from the time point at which the constraint is enabled.
-- A variable name *vname* starts with a lowercase letter.
-- The notation *vname*$′$ means the derivative of *vname*, and *vname*$-$ means the left-hand limit of *vname*.
+- A variable name $v\kern-1pt n\kern-1pt a\kern-1pt m\kern-1pt e$ starts with a lowercase letter.
+- The notation $v\kern-1pt n\kern-1pt a\kern-1pt m\kern-1pt e′$ means the derivative of $v\kern-1pt n\kern-1pt a\kern-1pt m\kern-1pt e$,
+and $v\kern-1pt n\kern-1pt a\kern-1pt m\kern-1pt e\kern-1pt -$ means the left-hand limit of $v\kern-1pt n\kern-1pt a\kern-1pt m\kern-1pt e$.
 
 ## Declaration of Constraint Hierarchies
 - A constraint can be given higher or lower priority than another.
@@ -75,13 +78,13 @@ as well as a priority list.
 - $\texttt{sum(}L\texttt{)}$ is a syntactic sugar of the sum of the elements in an expression list $L$
 
 ## Built-in Constants and Functions
-- Napier's constant " $\texttt{E}$ " and the ratio of circumference to diameter " $\texttt{Pi}$ " can be used as constant values.
+- Napier's constant $"\texttt{E}"$ and the ratio of circumference to diameter $"\texttt{Pi}"$ can be used as constant values.
 - The following mathematical functions are available.  Note that $\texttt{Sqrt(}x\texttt{)}$ and $\texttt{Exp(}x\texttt{)}$ are missing because they can be expressed as $x\verb|^(1/2)|$ and $\verb|E^|x$, respectively.
 
 $$\begin{align}
 &\texttt{Log(}x\texttt{)}\\
 &\texttt{Sin(}x\texttt{)},\  \texttt{Cos(}x\texttt{)},\ \texttt{Tan(}x\texttt{)},\ \texttt{Asin(}x\texttt{)},\ \texttt{Acos(}x\texttt{)},\  \texttt{Atan(}x\texttt{)}\\
-&\texttt{Sinh(}x\texttt{)},\ \texttt{Cosh(}x\texttt{)}, \\texttt{Tanh(}x\texttt{)},\ \texttt{Asinh(}x\texttt{)},\ \texttt{Acosh(}x\texttt{)},\  \texttt{Atanh(}x\texttt{)}\\
+&\texttt{Sinh(}x\texttt{)},\ \texttt{Cosh(}x\texttt{)},\ \texttt{Tanh(}x\texttt{)},\ \texttt{Asinh(}x\texttt{)},\ \texttt{Acosh(}x\texttt{)},\  \texttt{Atanh(}x\texttt{)}\\
 &\texttt{Floor(}x\texttt{)}
 \end{align}$$
 
