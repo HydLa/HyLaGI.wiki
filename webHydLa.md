@@ -1,13 +1,14 @@
-# URL of online webHydLa
-http://webhydla.ueda.info.waseda.ac.jp/
-
-You can also run webHyLa locally; see https://github.com/HydLa/webHydLa.
-
 # Overview
+
+webHydLa is a web interface for HydLa programs, which is currently available online at
+http://webhydla.ueda.info.waseda.ac.jp/.
+webHydLa can also be run locally by downloading it from
+https://github.com/HydLa/webHydLa.
+
 The features of webHydLa include
 
 - syntax highlighting for HydLa and
-- 3D visualization of trajectories.
+- 3D/2D visualization of parametrized trajectories.
 
 # Screenshot
 
@@ -18,8 +19,8 @@ The features of webHydLa include
 # Usage
 - Edit your program on the upper frame.
 - Simulate your program by pushing the red "Run" button.
-- The result will be displayed in the lower frame that appear by scrolling the page.
-- The number of phases and/or the period of simulation can be specified in the upper frame.  Their default values in each model can be specified in a comment line of the model.
+- The result will be displayed in the lower frame that appears by scrolling the page.
+- The number of phases and/or the period of simulation can be specified in the upper frame.  Their default values in each model can be specified in a comment line of the model as follows:
     - To simulate the model for 10 phases by default, say
 
           //#hylagi -p 10
