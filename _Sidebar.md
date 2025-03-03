@@ -1,4 +1,4 @@
-- [[Introduction]]
+- [[Home]]
 - HydLa
     - [[First Example]]
     - [[Syntax]]
