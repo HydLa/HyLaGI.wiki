@@ -11,8 +11,9 @@ The features of webHydLa include
 
 # Screenshot
 
-![image](https://github.com/user-attachments/assets/a1d9e2c1-547a-4ddb-9bba-9ff17d93c7db)
-![image](https://github.com/user-attachments/assets/7cc1cdcb-0fa2-45a2-86b6-199c9ee771fe)
+<img src="https://github.com/user-attachments/assets/a1d9e2c1-547a-4ddb-9bba-9ff17d93c7db" width="65%"/> 
+
+<img src="https://github.com/user-attachments/assets/7cc1cdcb-0fa2-45a2-86b6-199c9ee771fe" width="65%"/> 
 
 # Usage
 - Edit your program on the upper frame.
