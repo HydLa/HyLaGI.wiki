@@ -7,7 +7,7 @@
                               // if the ball reaches the ground, it bounces
     INIT, FALL << BOUNCE.     // FALL is weaker than BOUNCE
 
-![image](https://github.com/user-attachments/assets/d65ec1c4-b7af-4ea9-a2e8-c9226c519a28)
+<img src="https://github.com/user-attachments/assets/d65ec1c4-b7af-4ea9-a2e8-c9226c519a28" width="30%"/>
 
 # Bouncing particle with a parametric initial height
 
@@ -17,7 +17,7 @@
     
     INIT, FALL << BOUNCE.
 
-![image](https://github.com/user-attachments/assets/dfb9abf3-16f4-4456-bc7e-88720797d483)
+<img src="https://github.com/user-attachments/assets/dfb9abf3-16f4-4456-bc7e-88720797d483" width="30%"/>
 
 # Bouncing particle in a parabolic vase
 
@@ -43,7 +43,7 @@
     
     INIT, SC, A << BOUNCE.
 
-![image](https://github.com/user-attachments/assets/bc2f573f-9c7f-4c9c-b3a1-6544f7526940)
+<img src="https://github.com/user-attachments/assets/bc2f573f-9c7f-4c9c-b3a1-6544f7526940" width="30%"/>
 
 # Bouncing particle in a circle
 
@@ -56,7 +56,7 @@
     ).
     INIT, RUN<<BOUNCE.
 
-![image](https://github.com/user-attachments/assets/5597e5bb-f903-42c7-8c16-ac23fcbd584c)
+<img src="https://github.com/user-attachments/assets/5597e5bb-f903-42c7-8c16-ac23fcbd584c8" width="36%"/>
 
 # Hot-Air Balloon with multiple parameters
 
@@ -90,7 +90,7 @@
     // constraint hierarchies
     INIT, PARAM, FALL, RISE, TIMER<<RESET.
 
-![image](https://github.com/user-attachments/assets/a62e0158-fbdb-4574-8b57-9cb14db3d0b6)
+<img src="https://github.com/user-attachments/assets/a62e0158-fbdb-4574-8b57-9cb14db3d0b6" width="36%"/>
 
 # Bouncing particle with magnetic force
 
@@ -106,7 +106,7 @@
     
     INIT,TIMER<<(SWITCHOFF,SWITCHON)<<TRUE,FALL<<BOUNCE.
 
-![image](https://github.com/user-attachments/assets/be4d6a6c-4e8e-4141-8115-41fc610cc4d3)
+<img src="https://github.com/user-attachments/assets/be4d6a6c-4e8e-4141-8115-41fc610cc4d3" width="30%"/>
 
 # Bouncing particle thrown toward a ceiling
 
@@ -122,7 +122,7 @@
     - If $10<y_0<11$, the ball bounces on the ceiling.
 - HyLaGI performs such a case analysis automatically.
 
-![image](https://github.com/user-attachments/assets/8c1ecf0b-f2b3-4959-8e11-471aada02b3b)
+<img src="https://github.com/user-attachments/assets/8c1ecf0b-f2b3-4959-8e11-471aada02b3b" width="30%"/>
 
 
 
