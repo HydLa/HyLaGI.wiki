@@ -1,4 +1,4 @@
-# Bouncing particle
+## Bouncing particle
 
     // y stands for the height of the ball
     INIT   <=> y = 10 & y' = 0. // initial state
@@ -9,7 +9,7 @@
 
 <img src="https://github.com/user-attachments/assets/d65ec1c4-b7af-4ea9-a2e8-c9226c519a28" width="30%"/>
 
-# Bouncing particle with a parametric initial height
+## Bouncing particle with a parametric initial height
 
     INIT   <=> 5 < y < 15 & y' = 0. // the initial height is uncertain
     FALL   <=> [](y'' = -10).
@@ -19,7 +19,7 @@
 
 <img src="https://github.com/user-attachments/assets/dfb9abf3-16f4-4456-bc7e-88720797d483" width="30%"/>
 
-# Bouncing particle in a parabolic vase
+## Bouncing particle in a parabolic vase
 
     /**
      *  bouncing particle on a curve of f(x) = (1/2) * x^2
@@ -45,7 +45,7 @@
 
 <img src="https://github.com/user-attachments/assets/bc2f573f-9c7f-4c9c-b3a1-6544f7526940" width="30%"/>
 
-# Bouncing particle in a circle
+## Bouncing particle in a circle
 
     INIT   <=> x = 0 /\ 0.5 < y < 0.6 /\ x' = 2 /\ y' = 1.
                                           // the initial position is uncertain
@@ -58,7 +58,7 @@
 
 <img src="https://github.com/user-attachments/assets/5597e5bb-f903-42c7-8c16-ac23fcbd584c8" width="36%"/>
 
-# Hot-Air Balloon with multiple parameters
+## Hot-Air Balloon with multiple parameters
 
     /* A program for a hot-air balloon that repeats rising and falling */
     // The initial condition of the balloon and the timer
@@ -92,7 +92,7 @@
 
 <img src="https://github.com/user-attachments/assets/a62e0158-fbdb-4574-8b57-9cb14db3d0b6" width="36%"/>
 
-# Bouncing particle with magnetic force
+## Bouncing particle with magnetic force
 
     INIT <=> y=10 & y'=0 & mag=0 & timer=0.
     FALL <=> [](y''=-10+mag).
@@ -108,7 +108,7 @@
 
 <img src="https://github.com/user-attachments/assets/be4d6a6c-4e8e-4141-8115-41fc610cc4d3" width="30%"/>
 
-# Bouncing particle thrown toward a ceiling
+## Bouncing particle thrown toward a ceiling
 
     INIT  <=> 9 < y < 11 & y' = 10. 
     FALL  <=> [](y'' = -10).
