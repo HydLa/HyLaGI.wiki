@@ -1,7 +1,7 @@
-(under construction)
-
-# URL
+# URL of online webHydLa
 http://webhydla.ueda.info.waseda.ac.jp/
+
+You can also run webHyLa locally; see https://github.com/HydLa/webHydLa.
 
 # Overview
 The features of webHydLa include
