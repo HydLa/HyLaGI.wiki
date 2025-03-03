@@ -2,8 +2,9 @@
 - HyLaGI is an implementation of HydLa.
 - HyLaGI features
     - error-free simulation,
-    - symbolic execution, and
-    - automatic case analysis.
+    - symbolic execution,
+    - automatic case analysis, and
+    - bounded model checking.
 
 # How to use HyLaGI
 1. HyLaGI requires Mathematica or Free Wolfram Engine separately installed.
@@ -13,16 +14,16 @@
 
         hylagi <program_path> [<options>] 
 
-    - For example, you can simulate examples/bouncing_particle.hydla (included by the HyLaGI archive) like below:
+    - For example, you can simulate examples/bouncing_particle.hydla (included in the HyLaGI archive) by:
 
           hylagi examples/bouncing_particle.hydla -t 10 -p 20 --fnd
 
     - "-t" stands for the time limit.
     - "-p" stands for the number of phases to simulate.
     - "--fnd" stands for the nondeterministic mode.   
-   If you want to simulate only one case, you can remove this option.   
-   (In fact, the option has no effect for this example program)
-    - If you want to know more options of HyLaGI, please type
+   If you want to simulate only one case, you can remove this option
+   (in fact, the option has no effect for this example program).
+    - Further options of HyLaGI can be viewed by typing:
 
           hylagi -h
 
