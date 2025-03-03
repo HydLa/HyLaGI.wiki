@@ -1,4 +1,4 @@
-# Overview
+## Overview
 - HyLaGI is an implementation of HydLa.
 - HyLaGI features
     - error-free simulation,
@@ -6,7 +6,7 @@
     - automatic case analysis, and
     - bounded model checking.
 
-# How to use HyLaGI
+## How to use HyLaGI
 1. HyLaGI requires Mathematica or Free Wolfram Engine separately installed.
 1. Download HyLaGI from https://github.com/HydLa/HyLaGI/wiki/HyLaGI/.
 1. Follow the instructions in READM.md *closely*.
@@ -27,7 +27,7 @@
 
           hylagi -h
 
-# ASSERT statement
+## ASSERT statement
 - HyLaGI features bounded model checking of HydLa programs.
 - We can specify the condition to be checked by adding a line of an $\texttt{ASSERT}$ statement to a HydLa program.
     - An $\texttt{ASSERT}$ statement should be in the following form:
