@@ -3,7 +3,7 @@
 # Syntax
 The abstract syntax of HydLa is given in the following BNF.
 
-<img src="https://github.com/user-attachments/assets/bba6d919-2c51-44b4-8ff4-03f1457c04a6" width="55%"/> 
+<img src="https://github.com/user-attachments/assets/bba6d919-2c51-44b4-8ff4-03f1457c04a6" width="60%"/> 
 
   
 The concrete syntax uses the symbols in the following table.
@@ -26,9 +26,9 @@ If the definition has no arguments, we can omit parentheses.
 - *Constraints* allow conjunctions of constraints and implications.
 - The antecedents of implications are called *guards*.
 - `[]` (called *box* or *always*) is a temporal operator which means that the constraint always holds from the time point at which the constraint is enabled.
-- A variable name $\textit{vname}$ starts with a lowercase letter.
-- The notation $\textit{vname}′$ means the derivative of $\textit{vname}$,
-and $\textit{vname}-$ means the left-hand limit of $\textit{vname}$.
+- A variable name $v\kern-.5pt n\kern-.5pt a\kern-.5pt m\kern-.5pt e$ starts with a lowercase letter.
+- The notation $v\kern-.5pt n\kern-.5pt a\kern-.5pt m\kern-.5pt e′$ means the derivative of $v\kern-.5pt n\kern-.5pt a\kern-.5pt m\kern-.5pt e$,
+and $v\kern-.5pt n\kern-.5pt a\kern-.5pt m\kern-.5pt e-$ means the left-hand limit of $v\kern-.5pt n\kern-.5pt a\kern-.5pt m\kern-.5pt e$.
 
 ## Declaration of Constraint Hierarchies
 - A constraint can be given higher or lower priority than another.
@@ -48,7 +48,7 @@ $$\forall R  (\neg \exists M( R \ll M )  \Rightarrow R \in {MS} )$$
 - In the modeling of hybrid systems, we often come across necessity to introduce
 multiple similar objects.
 - HydLa provides list comprehention to describe models with multiple objects.
-- A list can be defined by the operator " $\texttt{:=}$ ", like `X := {x0..x9}`
+- A list can be defined by the operator $"\texttt{:=}"$, like `X := {x0..x9}`
 - There are two types of lists: priority lists and expression lists.
 
 ### Priority List
